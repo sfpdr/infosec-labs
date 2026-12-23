@@ -1,0 +1,28 @@
+# Сборка
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+build/
+dist/
+
+# IDE и инструменты анализа
+.vscode/
+.idea/
+*.gpr
+*.rep/
+__pycache__/
+*.pyc
+
+# Локальные входные и выходные файлы crackme
+/01-crackme-protection/src/password.txt
+/01-crackme-protection/src/serial.txt
+/01-crackme-protection/src/message_enc.txt
+
+# Большие файлы восстановления и служебные данные ОС
+*.img
+*.log
+.DS_Store
+Thumbs.db
